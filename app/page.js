@@ -8,7 +8,7 @@ export default function Home() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-100">
       <div className="bg-white p-8 rounded-lg shadow-lg text-center">
-        <h1 className="text-4xl font-bold mb-8">Counter App</h1>
+        <h1 className="text-4xl font-bold mb-8">Amazing Counter</h1>
         
         <div className="text-6xl font-bold mb-8 text-blue-600">
           {count}
